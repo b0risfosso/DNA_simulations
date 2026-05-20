@@ -1,0 +1,7 @@
+A pack of interactive 3D Python simulations about DNA processes.
+
+Explore CRISPR cutting, DNA replication, mutation repair, chromosome packaging, and RNA transcription through stylized VPython scenes with rule-based autonomous controllers.
+
+Each simulation includes moving biological structures, particles, labels, keyboard controls, reset loops, and multiple behavior modes.
+
+This is an educational and artistic simulation pack, not a molecularly exact scientific model.

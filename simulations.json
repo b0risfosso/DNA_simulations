@@ -1,0 +1,32 @@
+[
+    {
+      "title": "CRISPR Cutting DNA",
+      "file": "simulations/crispr_cutting_dna_ai_simulation.py",
+      "type": "VPython simulation",
+      "tags": ["DNA", "CRISPR", "Cas9", "AI controller", "biology"]
+    },
+    {
+      "title": "DNA Double Helix Replication",
+      "file": "simulations/dna_double_helix_replication_ai_simulation.py",
+      "type": "VPython simulation",
+      "tags": ["DNA", "replication", "helicase", "polymerase", "AI controller"]
+    },
+    {
+      "title": "DNA Mutation and Repair",
+      "file": "simulations/dna_mutation_repair_ai_simulation.py",
+      "type": "VPython simulation",
+      "tags": ["DNA", "mutation", "repair", "enzymes", "AI controller"]
+    },
+    {
+      "title": "DNA Packaging into Chromosomes",
+      "file": "simulations/dna_packaging_chromosome_ai_simulation.py",
+      "type": "VPython simulation",
+      "tags": ["DNA", "chromosome", "histone", "chromatin", "AI controller"]
+    },
+    {
+      "title": "DNA Transcription into RNA",
+      "file": "simulations/dna_transcription_rna_ai_vpython_fixed.py",
+      "type": "VPython simulation",
+      "tags": ["DNA", "RNA", "transcription", "polymerase", "AI controller"]
+    }
+  ]
